@@ -1,0 +1,45 @@
+import type { I18nTexts } from './en.js';
+
+export const de: I18nTexts = {
+	brandBadge: 'Lax Vox',
+	brandTitle: 'Stimm-Leitfaden',
+	heroTag: 'Wasserwiderstandstherapie',
+	searchPlaceholder: 'Leitfaden durchsuchen...',
+	searchKbd: 'Strg K',
+	searchTitle: 'Leitfaden durchsuchen',
+	searchNoResults: 'Keine Kapitel oder Themen gefunden für',
+	searchHelp: 'Suchbegriff eingeben, um alle Kapitel, Übungen und Abschnitte zu durchsuchen',
+	overviewAndIndex: 'Übersicht & Index',
+	heroBadge: 'Training mit halbverschlossenem Ansatzrohr',
+	heroTitle: 'Befreie deine Stimme',
+	heroTitleAccent: 'mit Lax Vox',
+	heroSubtitle:
+		'Ein evidenzbasierter Leitfaden zur Lax-Vox-Schlauchtechnik: wie das Phonieren ins Wasser wirkt, wie du sie richtig aufbaust, wie lange du übst, wann du besser pausierst – und 22 aufbauende Übungen mit fertigen Routinen für Singende, Sprechende und Lehrkräfte.',
+	statExercises: 'Aufbauende Übungen',
+	statRoutines: 'Fertige Routinen',
+	statMinutes: 'Minuten pro Einheit',
+	statChapters: 'Kapitel',
+	medicalTitle: 'Kein Ersatz für ärztliche Abklärung',
+	medicalText:
+		'Dieser Leitfaden dient der Information und der Pflege einer gesunden Stimme. Heiserkeit, die länger als 4 Wochen anhält, Schmerzen, Atem- oder Schluckbeschwerden sowie Stimmprobleme bei Berufssprechern gehören vor dem Üben in die Hände einer HNO-Ärztin bzw. eines HNO-Arztes und einer Logopädin bzw. eines Logopäden.',
+	manualTocTitle: 'Inhaltsverzeichnis',
+	readChapter: 'Kapitel lesen',
+	breadcrumbManual: 'Leitfaden',
+	breadcrumbChapter: 'Kapitel',
+	prevChapter: 'Vorheriges Kapitel',
+	nextChapter: 'Nächstes Kapitel',
+	toggleTheme: 'Hell-/Dunkelmodus umschalten',
+	switchLang: 'Sprache',
+	heroCta: 'Jetzt lesen',
+	footerNote:
+		'Unabhängiger Informations-Leitfaden, keine medizinische Beratung. LAX VOX® und DoctorVox® sind Marken der jeweiligen Inhaber.',
+	heroCtaSearch: 'Leitfaden durchsuchen',
+	manualWord: 'Leitfaden',
+	navLabel: 'Leitfaden-Navigation',
+	toggleMenu: 'Navigationsmenü ein-/ausblenden',
+	closeSearch: 'Suche schließen',
+	popularTopics: 'Beliebte Themen',
+	notFoundTitle: 'Thema oder Kapitel nicht gefunden',
+	notFoundText: 'Das gesuchte Kapitel oder der Abschnitt existiert nicht oder wurde verschoben.',
+	backHome: 'Zurück zur Übersicht'
+};

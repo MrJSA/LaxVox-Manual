@@ -1,0 +1,10 @@
+# /etc/caddy/sites/laxvox-manual.caddy (uses the `common` snippet from your Caddyfile)
+laxvox.mrjsa.com {
+	# Two years of HTTPS-only, replacing the shorter value from `common`. Must be deferred (>)
+	# and stand before `import common`, otherwise the value from `common` wins.
+	header >Strict-Transport-Security "max-age=63072000; includeSubDomains"
+	# The manual sets its own cache + security headers (incl. CSP) and serves
+	# pre-compressed files, so no `encode` here (same as mrjsa.com).
+	import common
+	reverse_proxy 127.0.0.1:8092
+}
